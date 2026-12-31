@@ -1,0 +1,11 @@
+[33mcommit 03c0d27c5248fe264bb32e0bcf9df86a9e19cb3e[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m
+Author: Shruti Kumari <shrutikumaridss940@gmail.com>
+Date:   Thu Dec 31 22:04:27 2026 +0530
+
+    Add NexaAI Self-RAG Assistant
+
+ .env                                |   6 [31m------[m
+ .gitignore                          |   4 [31m----[m
+ __pycache__/backend.cpython-314.pyc | Bin [31m24240[m -> [32m0[m bytes
+ h origin main                       |  12 [32m++++++++++++[m
+ 4 files changed, 12 insertions(+), 10 deletions(-)

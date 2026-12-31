@@ -1,0 +1,12 @@
+pydantic
+langgraph
+langchain
+typing
+langchain_core
+langchain_groq
+python_dotenv
+langchain-google-genai
+streamlit
+faiss-cpu>=1.8.0
+pypdf
+langchain_ollama
