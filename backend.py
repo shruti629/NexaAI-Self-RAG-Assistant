@@ -13,6 +13,7 @@ from langchain_core.prompts import ChatPromptTemplate
 from langgraph.graph import StateGraph, START, END
 
 
+
 # ============================================================
 # State and structured output schemas
 # ============================================================
@@ -116,7 +117,7 @@ def build_retriever(documents_dir: str = "data"):
     if not chunks:
         raise ValueError("No text could be extracted from the supplied PDF documents.")
 
-    embeddings = OllamaEmbeddings(model="nomic-embed-text")
+    embeddings = OllamaEmbeddings(model="nomic-embed-text",base_url="http://host.docker.internal:11434")
     vector_store = FAISS.from_documents(chunks, embeddings)
     retriever = vector_store.as_retriever(search_kwargs={"k": 4})
     return retriever, len(docs), len(chunks)

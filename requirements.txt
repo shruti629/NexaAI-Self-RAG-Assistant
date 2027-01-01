@@ -10,3 +10,4 @@ streamlit
 faiss-cpu>=1.8.0
 pypdf
 langchain_ollama
+langchain_community
